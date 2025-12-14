@@ -1,0 +1,10 @@
+{
+  "dictionaries": [
+    "cpp-legacy",
+    "cpp",
+    "cpp-refined",
+    "gaming-terms",
+    "game-development"
+  ],
+  "words": ["vblank"]
+}
