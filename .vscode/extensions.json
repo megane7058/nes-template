@@ -5,6 +5,6 @@
     "streetsidesoftware.code-spell-checker",
     "rubbersheep.gi",
     "ms-vscode.makefile-tools",
-    "prettier.prettier-vscode"
+    "esbenp.prettier-vscode"
   ]
 }
